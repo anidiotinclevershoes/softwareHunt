@@ -641,7 +641,7 @@
 
 ## 2026-12-17 — AI substitution and commercial review of existing work
 
-Scope was a reassessment, with 0 new numbered attempts, 0 promotions, 0 outreach and 0 paid commitments found. Ran 26 web search queries across 11 existing propositions (including adjacent substitutes), plus targeted page checks. Reviewed the Oct 16 N01–05 shortlist and Oct 15 validation sprint on this branch. The attached October board predates both. The earlier 60-direction exercise was already completed. Preserve all prior verdicts, including 295 numbered kills. No inference about the wider success rate of software ventures is possible from this selected sample.
+Scope was a reassessment, with 0 new numbered attempts, 0 promotions, 0 outreach and 0 paid commitments found. Ran 28 web search queries across 11 existing propositions (including adjacent substitutes), plus targeted page checks. Reviewed the Oct 16 N01–05 shortlist and Oct 15 validation sprint on this branch. The attached October board predates both. The earlier 60-direction exercise was already completed. Preserve all prior verdicts, including 295 numbered kills. No inference about the wider success rate of software ventures is possible from this selected sample.
 
 ### What changes the decision
 
