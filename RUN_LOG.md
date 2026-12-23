@@ -681,3 +681,13 @@ Read only the authorised project record, latest decision log and linked artifact
 
 ### Proposed stop rule
 Blind replay on ten historical handoffs against that prompt and shared markdown. Require two independently confirmed consequential omissions missed by the control, zero false closures and no routine manual logging. These are proposed thresholds. Stop if equivalent. A win merits a buyer test only after qualifying access. Require paid demand before product build.
+
+
+## 2026-12-23 — Android user pain and new publisher breakouts
+
+[Report with linked chart rows, buyer evidence and counterexamples](research/2026-12-23-android-pain-and-breakout-apps.md) · evidence commit 3d726014ce6279bd4af82839f7385300dc5383e2.
+
+- User-directed Android review by three pain researchers and a fourth breakout researcher, with independent checks. 20 user jobs (7 everyday, 6 paid work, 7 hobbies). Related alert and alarm use cases share underlying mechanisms. No numbered attempts or board promotions. No outreach, spending, builds or device tests. Selected searches recorded, no aggregate query count claimed.
+- [September](https://www.appbrain.com/stats/monthly-top/2026/09/non_games/all), [October](https://www.appbrain.com/stats/monthly-top/2026/10/non_games/all) and [November](https://www.appbrain.com/stats/monthly-top/2026/11/non_games/all) AppBrain non-game launches. 60 chart slots, 58 packages, 56 linked records. Of 30 download leaders, 15 listed, 13 unavailable, 2 unknown. Of 30 five-star to one-star ratio leaders, 26 listed and 4 unavailable. Two overlaps. Availability does not measure customer retention or revenue. Darbuna and Game Reaper had one visible Play title each at the check. First-ever developer status and acquisition spend remain unknown.
+- [CompanyCam](https://play.google.com/store/apps/details?gl=us&hl=en&id=com.agilx.companycam) subscriber reported shopping for a replacement with 70+ clients depending on monthly reports. The vendor moved the feature and issued updates. Several close Android products show small cumulative install thresholds. Irish reporting workflows verified, no local switching commitment. Other pains face working substitutes, platform restrictions, support cost or weak evidence of payment.
+- Decision unchanged. No new outreach-ready or build-ready opportunity. Cheapest proposed test is a timed repeat visit with the same 12 mock photos and two notes in existing tools. Stop if a correct repeat report takes under 90 seconds. No experiment was run.
